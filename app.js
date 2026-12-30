@@ -7,3 +7,10 @@ function addPost(){if(!$('date').value||!$('content').value.trim())return alert(
  P.push({date:$('date').value,plat:$('plat').value,status:$('status').value,content:$('content').value.trim()});save();render();}
 function exportJSON(){const a=document.createElement('a');a.href='data:application/json;charset=utf-8,'+encodeURIComponent(JSON.stringify(P,null,2));a.download='social-calendar.json';a.click();}
 $('filter').addEventListener('input',render);render();
+/* v0.2.0 7-day content ideas */
+(function(){var m=document.querySelector('main');if(!m)return;var c=document.createElement('div');c.className='card';
+c.innerHTML='<h3>7-day content idea generator</h3><label>Your niche / topic</label><input id="v2niche" placeholder="e.g. home baking, fitness, travel"><button id="v2gen">Generate 7 ideas</button><div id="v2out"></div><p><small>Posting-time guide: weekdays 11am–1pm and 7–9pm local time usually perform well; test your own audience and keep what works.</small></p>';
+m.appendChild(c);
+c.querySelector('#v2gen').onclick=function(){var n=(c.querySelector('#v2niche').value||'your niche').trim();
+var ideas=['Monday — Quick tip: one '+n+' mistake beginners make (short video)','Tuesday — Behind the scenes: how you prepare / work on '+n,'Wednesday — Teach: a simple step-by-step '+n+' guide (carousel or thread)','Thursday — Story: a real customer / personal '+n+' result','Friday — Fun: myth vs fact about '+n+' (poll in comments)','Saturday — Community: ask your audience their biggest '+n+' question','Sunday — Recap: your best '+n+' tip of the week + what is coming next'];
+c.querySelector('#v2out').innerHTML=ideas.map(function(x){return '<div class="item">'+x.replace(/</g,'&lt;')+'</div>';}).join('');};})();

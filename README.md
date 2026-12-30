@@ -2,13 +2,14 @@
 
 Plan a month of social media posts — platform, date, content and status, saved in your browser.
 
-> Created by **Muhammad Ilyas** · [ZKS Hajj](https://zkshajj.com) · [ZKS ERP portal](https://zkshajj.com/portal/) · [Wexara](https://wexara.io) · [Wexara Leads](https://leads.wexara.io)
+> **Created by Muhammad Ilyas** · [ZKS Hajj](https://zkshajj.com) · [ZKS ERP portal](https://zkshajj.com/portal/) · [Wexara](https://wexara.io) · [Wexara Leads](https://leads.wexara.io)
 
 ## Features
 
 - Add posts with date, platform and status
 - Filter by platform, see what is next
 - Export your plan as JSON
+- 7-day content idea generator by niche, with a posting-time guide
 - No server, no sign-up, no installation — open `index.html` and it works, even offline.
 - Mobile friendly. Your data stays in your own browser.
 
@@ -34,4 +35,4 @@ MIT — free to use, copy and modify. See [LICENSE](LICENSE).
 
 ---
 
-Created by **Muhammad Ilyas** · [ZKS Hajj](https://zkshajj.com) · [ZKS ERP portal](https://zkshajj.com/portal/) · [Wexara](https://wexara.io) · [Wexara Leads](https://leads.wexara.io)
+**Created by Muhammad Ilyas** · [ZKS Hajj](https://zkshajj.com) · [ZKS ERP portal](https://zkshajj.com/portal/) · [Wexara](https://wexara.io) · [Wexara Leads](https://leads.wexara.io)
